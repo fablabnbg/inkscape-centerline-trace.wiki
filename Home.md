@@ -5,11 +5,11 @@ Installation
 
 Linux
 ----- 
-There are Debian/Ubuntu packages released [here](https://github.com/fablabnbg/inkscape-centerline-trace/releases)
+[There are Debian/Ubuntu packages released here](https://github.com/fablabnbg/inkscape-centerline-trace/releases).
 
 Windows
 -------
-An installation procedure was discovered by @arpruss [here](https://github.com/fablabnbg/inkscape-centerline-trace/issues/5#issuecomment-265520576)
+[User @arpruss](https://github.com/arpruss) discovered [an installation procedure here](https://github.com/fablabnbg/inkscape-centerline-trace/issues/5#issuecomment-265520576).
 
 Mac
 ---
